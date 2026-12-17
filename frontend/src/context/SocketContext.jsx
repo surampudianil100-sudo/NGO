@@ -26,6 +26,8 @@ export const SocketProvider = ({ children }) => {
   const [lastEvent, setLastEvent] = useState(null);
 
   useEffect(() => {
+    if (import.meta.env.VITE_ENABLE_SOCKET === "false") return;
+
     const socketUrl = resolveSocketUrl();
     const client = io(socketUrl, {
       withCredentials: true,

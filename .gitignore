@@ -4,4 +4,25 @@ dist/
 build/
 *.log
 .DS_Store
+# Environment variables
+.env
+.env.*
+!.env.example
 
+# Dependencies and build output
+node_modules/
+dist/
+
+# Backup files
+*.backup
+*.save
+
+# Lambda deployment packages
+*.zip
+
+# Private keys
+*.pem
+*.key
+
+# Local testing
+backend/test-lambda.mjs
